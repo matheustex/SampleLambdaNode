@@ -19,6 +19,6 @@
   "homepage": "https://github.com/matheustex/SampleLambdaNode#readme",
   "dependencies": {
     "bluebird": "^3.7.2",
-    "uuid": "^3.4.0"
+    "uuid": "^14.0.0"
   }
 }
